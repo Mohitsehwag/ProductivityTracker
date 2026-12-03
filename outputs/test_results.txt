@@ -1,0 +1,37 @@
+test_daily_fills_gaps (tests.test_tracker.TestAnalysis.test_daily_fills_gaps) ... ok
+test_metrics (tests.test_tracker.TestAnalysis.test_metrics) ... ok
+test_due_today_and_whitespace_title (tests.test_tracker.TestBoundaries.test_due_today_and_whitespace_title) ... ok
+test_empty_manager (tests.test_tracker.TestBoundaries.test_empty_manager) ... ok
+test_leap_day (tests.test_tracker.TestBoundaries.test_leap_day) ... ok
+test_minutes_limits (tests.test_tracker.TestBoundaries.test_minutes_limits) ... ok
+test_title_length_limit (tests.test_tracker.TestBoundaries.test_title_length_limit) ... ok
+test_bad_category_priority_status (tests.test_tracker.TestInvalidInputs.test_bad_category_priority_status) ... ok
+test_bad_dates (tests.test_tracker.TestInvalidInputs.test_bad_dates) ... ok
+test_bad_minutes (tests.test_tracker.TestInvalidInputs.test_bad_minutes) ... ok
+test_complete_before_creation (tests.test_tracker.TestInvalidInputs.test_complete_before_creation) ... ok
+test_empty_and_blank_title (tests.test_tracker.TestInvalidInputs.test_empty_and_blank_title) ... ok
+test_failed_update_changes_nothing (tests.test_tracker.TestInvalidInputs.test_failed_update_changes_nothing) ... ok
+test_unknown_id (tests.test_tracker.TestInvalidInputs.test_unknown_id) ... ok
+test_update_unknown_field (tests.test_tracker.TestInvalidInputs.test_update_unknown_field) ... ok
+test_corrupt_json (tests.test_tracker.TestStorageErrors.test_corrupt_json) ... ok
+test_csv_bad_rows_skipped (tests.test_tracker.TestStorageErrors.test_csv_bad_rows_skipped) ...   (skipped 2 invalid row(s) while importing)
+ok
+test_csv_missing_file (tests.test_tracker.TestStorageErrors.test_csv_missing_file) ... ok
+test_missing_file_is_empty (tests.test_tracker.TestStorageErrors.test_missing_file_is_empty) ... ok
+test_record_missing_field (tests.test_tracker.TestStorageErrors.test_record_missing_field) ... ok
+test_unwritable_location (tests.test_tracker.TestStorageErrors.test_unwritable_location) ... ok
+test_wrong_structure (tests.test_tracker.TestStorageErrors.test_wrong_structure) ... ok
+test_add_and_persist (tests.test_tracker.TestValidInputs.test_add_and_persist) ... ok
+test_case_insensitive_choices (tests.test_tracker.TestValidInputs.test_case_insensitive_choices) ... ok
+test_csv_round_trip (tests.test_tracker.TestValidInputs.test_csv_round_trip) ... ok
+test_delete (tests.test_tracker.TestValidInputs.test_delete) ... ok
+test_ids_increment_and_never_reused (tests.test_tracker.TestValidInputs.test_ids_increment_and_never_reused) ... ok
+test_priority_rule (tests.test_tracker.TestValidInputs.test_priority_rule) ... ok
+test_reopen_clears_completed_date (tests.test_tracker.TestValidInputs.test_reopen_clears_completed_date) ... ok
+test_search_filters (tests.test_tracker.TestValidInputs.test_search_filters) ... ok
+test_update_and_complete (tests.test_tracker.TestValidInputs.test_update_and_complete) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.029s
+
+OK

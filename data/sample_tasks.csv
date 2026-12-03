@@ -1,0 +1,46 @@
+id,title,category,priority,status,due_date,created_date,completed_date,estimated_minutes,actual_minutes,notes
+1,Sleep before 11pm,Health,Medium,Completed,2026-11-30,2026-11-23,2026-11-28,30,24,sample record
+2,Make notes on Linux commands,Study,Medium,Completed,2026-11-15,2026-11-13,2026-11-13,45,64,sample record
+3,Practice pandas exercises,Coding,High,Completed,2026-11-20,2026-11-18,2026-11-22,60,91,sample record
+4,Capstone README,Project,Medium,Completed,2026-11-26,2026-11-20,2026-11-23,120,176,sample record
+5,Gym session,Health,High,Completed,2026-11-07,2026-11-03,2026-11-08,60,51,sample record
+6,Refactor utility functions,Coding,Medium,Pending,2026-11-16,2026-11-12,,120,,sample record
+7,Pay hostel fees,Personal,Medium,Completed,2026-11-23,2026-11-20,2026-11-26,30,29,sample record
+8,Design database schema,Project,Low,Pending,2026-11-30,2026-11-21,,45,,sample record
+9,Push code to GitHub,Coding,High,Completed,2026-11-09,2026-11-08,2026-11-11,60,96,sample record
+10,Draft project report,Project,Low,Completed,2026-11-25,2026-11-19,2026-11-26,60,50,sample record
+11,Team meeting notes,Project,High,Completed,2026-11-09,2026-11-05,2026-11-11,90,143,sample record
+12,Clean desk,Personal,Low,Completed,2026-11-19,2026-11-13,2026-11-14,30,43,sample record
+13,Build portfolio page,Coding,Medium,Completed,2026-11-07,2026-11-04,2026-11-05,180,195,sample record
+14,Drink 3L water,Health,Medium,In Progress,2026-11-28,2026-11-20,,90,,sample record
+15,Buy stationery,Personal,Medium,Pending,2026-11-26,2026-11-24,,90,,sample record
+16,Practice SQL queries,Study,Low,Completed,2026-11-13,2026-11-11,2026-11-15,30,50,sample record
+17,Morning walk,Health,Medium,In Progress,2026-11-28,2026-11-25,,20,,sample record
+18,Revise Python loops,Study,Medium,Completed,2026-11-30,2026-11-21,2026-11-23,30,37,sample record
+19,Update LinkedIn profile,Other,High,Completed,2026-12-04,2026-11-25,2026-11-25,90,73,sample record
+20,Write unit tests,Coding,Low,Pending,2026-11-17,2026-11-12,,30,,sample record
+21,Collect project screenshots,Project,High,Completed,2026-11-11,2026-11-03,2026-11-05,180,149,sample record
+22,Solve maths worksheet,Study,Low,Pending,2026-11-25,2026-11-16,,90,,sample record
+23,Prepare demo slides,Project,High,Completed,2026-11-16,2026-11-07,2026-11-11,120,131,sample record
+24,Call family,Personal,Medium,Completed,2026-11-28,2026-11-22,2026-11-25,90,83,sample record
+25,Prepare for quiz,Study,Medium,Completed,2026-11-12,2026-11-11,2026-11-11,30,23,sample record
+26,Renew library card,Other,Low,In Progress,2026-11-22,2026-11-21,,20,,sample record
+27,Watch ML lecture,Study,Medium,Completed,2026-11-13,2026-11-08,2026-11-15,30,28,sample record
+28,Yoga practice,Health,Low,Pending,2026-11-23,2026-11-16,,20,,sample record
+29,Organise files,Other,High,Completed,2026-11-22,2026-11-14,2026-11-15,20,15,sample record
+30,Fix bug in API client,Coding,High,Completed,2026-11-30,2026-11-24,2026-11-27,20,24,sample record
+31,Plan weekend trip,Personal,Low,Completed,2026-11-12,2026-11-05,2026-11-06,60,68,sample record
+32,Read OS chapter 3,Study,Low,Pending,2026-11-20,2026-11-18,,90,,sample record
+33,Write shell script,Coding,Low,Completed,2026-11-29,2026-11-25,2026-12-01,60,96,sample record
+34,Sleep before 11pm,Health,Low,Completed,2026-11-13,2026-11-06,2026-11-13,60,59,sample record
+35,Make notes on Linux commands,Study,Medium,Completed,2026-12-02,2026-11-23,2026-11-27,60,55,sample record
+36,Practice pandas exercises,Coding,Low,Completed,2026-11-11,2026-11-02,2026-11-09,45,54,sample record
+37,Capstone README,Project,Low,Completed,2026-11-20,2026-11-17,2026-11-19,90,69,sample record
+38,Gym session,Health,Medium,Completed,2026-11-07,2026-11-03,2026-11-03,90,118,sample record
+39,Refactor utility functions,Coding,Medium,Completed,2026-11-23,2026-11-14,2026-11-19,45,42,sample record
+40,Pay hostel fees,Personal,Medium,Completed,2026-11-16,2026-11-13,2026-11-14,45,31,sample record
+41,Design database schema,Project,Low,Completed,2026-11-22,2026-11-20,2026-11-22,30,48,sample record
+42,Push code to GitHub,Coding,Medium,Completed,2026-11-07,2026-11-03,2026-11-11,30,42,sample record
+43,Draft project report,Project,Low,Completed,2026-11-29,2026-11-20,2026-11-21,180,295,sample record
+44,Team meeting notes,Project,Low,In Progress,2026-11-10,2026-11-05,,20,,sample record
+45,Clean desk,Personal,High,Completed,2026-11-14,2026-11-10,2026-11-14,30,36,sample record

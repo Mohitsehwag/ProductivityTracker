@@ -1,0 +1,302 @@
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 2
+ ID  Title                            Category  Prio   Status      Due       
+-----------------------------------------------------------------------------
+  6  Refactor utility functions       Coding    Medium Pending     2026-11-16 !
+ 15  Buy stationery                   Personal  Medium Pending     2026-11-26 !
+ 14  Drink 3L water                   Health    Medium In Progress 2026-11-28 !
+ 17  Morning walk                     Health    Medium In Progress 2026-11-28 !
+ 44  Team meeting notes               Project   Low    In Progress 2026-11-10 !
+ 20  Write unit tests                 Coding    Low    Pending     2026-11-17 !
+ 32  Read OS chapter 3                Study     Low    Pending     2026-11-20 !
+ 26  Renew library card               Other     Low    In Progress 2026-11-22 !
+ 28  Yoga practice                    Health    Low    Pending     2026-11-23 !
+ 22  Solve maths worksheet            Study     Low    Pending     2026-11-25 !
+  8  Design database schema           Project   Low    Pending     2026-11-30 !
+  5  Gym session                      Health    High   Completed   2026-11-07
+  9  Push code to GitHub              Coding    High   Completed   2026-11-09
+ 11  Team meeting notes               Project   High   Completed   2026-11-09
+ 21  Collect project screenshots      Project   High   Completed   2026-11-11
+ 45  Clean desk                       Personal  High   Completed   2026-11-14
+ 23  Prepare demo slides              Project   High   Completed   2026-11-16
+  3  Practice pandas exercises        Coding    High   Completed   2026-11-20
+ 29  Organise files                   Other     High   Completed   2026-11-22
+ 30  Fix bug in API client            Coding    High   Completed   2026-11-30
+ 19  Update LinkedIn profile          Other     High   Completed   2026-12-04
+ 13  Build portfolio page             Coding    Medium Completed   2026-11-07
+ 38  Gym session                      Health    Medium Completed   2026-11-07
+ 42  Push code to GitHub              Coding    Medium Completed   2026-11-07
+ 25  Prepare for quiz                 Study     Medium Completed   2026-11-12
+ 27  Watch ML lecture                 Study     Medium Completed   2026-11-13
+  2  Make notes on Linux commands     Study     Medium Completed   2026-11-15
+ 40  Pay hostel fees                  Personal  Medium Completed   2026-11-16
+  7  Pay hostel fees                  Personal  Medium Completed   2026-11-23
+ 39  Refactor utility functions       Coding    Medium Completed   2026-11-23
+  4  Capstone README                  Project   Medium Completed   2026-11-26
+ 24  Call family                      Personal  Medium Completed   2026-11-28
+  1  Sleep before 11pm                Health    Medium Completed   2026-11-30
+ 18  Revise Python loops              Study     Medium Completed   2026-11-30
+ 35  Make notes on Linux commands     Study     Medium Completed   2026-12-02
+ 36  Practice pandas exercises        Coding    Low    Completed   2026-11-11
+ 31  Plan weekend trip                Personal  Low    Completed   2026-11-12
+ 16  Practice SQL queries             Study     Low    Completed   2026-11-13
+ 34  Sleep before 11pm                Health    Low    Completed   2026-11-13
+ 12  Clean desk                       Personal  Low    Completed   2026-11-19
+ 37  Capstone README                  Project   Low    Completed   2026-11-20
+ 41  Design database schema           Project   Low    Completed   2026-11-22
+ 10  Draft project report             Project   Low    Completed   2026-11-25
+ 33  Write shell script               Coding    Low    Completed   2026-11-29
+ 43  Draft project report             Project   Low    Completed   2026-11-29
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 1
+  Categories: Study, Coding, Project, Personal, Health, Other
+  Priorities: Low, Medium, High
+Title: Finish capstone report
+Category [Other]: Project
+Priority [Medium]: High
+Due date (YYYY-MM-DD): 2026-12-05
+Estimated minutes (optional): 90
+Notes (optional): demo task
+  Added task #46: Finish capstone report
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 1
+  Categories: Study, Coding, Project, Personal, Health, Other
+  Priorities: Low, Medium, High
+Title: 
+Category [Other]: Study
+Priority [Medium]: Low
+Due date (YYYY-MM-DD): 2026-12-05
+Estimated minutes (optional): 
+Notes (optional): 
+  [!] Title cannot be empty.
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 1
+  Categories: Study, Coding, Project, Personal, Health, Other
+  Priorities: Low, Medium, High
+Title: Bad date task
+Category [Other]: Study
+Priority [Medium]: Low
+Due date (YYYY-MM-DD): 31/12/2026
+Estimated minutes (optional): 
+Notes (optional): 
+  [!] due_date '31/12/2026' is not a valid date (use YYYY-MM-DD).
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 1
+  Categories: Study, Coding, Project, Personal, Health, Other
+  Priorities: Low, Medium, High
+Title: Bad minutes
+Category [Other]: Study
+Priority [Medium]: Low
+Due date (YYYY-MM-DD): 2026-12-05
+Estimated minutes (optional): abc
+Notes (optional): 
+  [!] estimated_minutes must be a whole number.
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 3
+Task id: 46
+  Editing #46 'Finish capstone report' (press Enter to keep a value)
+  title: 
+  category: 
+  priority: Medium
+  status: In Progress
+  due_date: 
+  estimated_minutes: 
+  notes: 
+  Task updated.
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 3
+Task id: 999
+  [!] No task with id 999.
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 4
+Task id: 46
+Actual minutes spent (optional): 100
+  Task #46 marked complete on 2026-12-03.
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 6
+Keyword (optional): python
+Category (Study/Coding/Project/Personal/Health/Other, optional): 
+Priority (Low/Medium/High, optional): 
+Status (Pending/In Progress/Completed, optional): 
+
+  1 match(es):
+ ID  Title                            Category  Prio   Status      Due       
+-----------------------------------------------------------------------------
+ 18  Revise Python loops              Study     Medium Completed   2026-11-30
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 5
+Task id: 46
+  Delete 'Finish capstone report'? (y/N) [n]: y
+  Deleted.
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 5
+Task id: abc
+  [!] Task id must be a number.
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: abc
+  [!] Please enter a number from 0 to 9.
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 7
+
+=== PRODUCTIVITY SUMMARY ===
+  total tasks             : 45
+  completed               : 34
+  open                    : 11
+  completion rate pct     : 75.6
+  overdue open            : 11
+  on time pct             : 70.6
+  avg days to complete    : 3.4
+  total hours logged      : 43.1
+  estimate accuracy pct   : 71.7
+
+--- By category ---
+          total  completed  completion_rate_pct
+category                                       
+Personal      7          6                 85.7
+Coding       10          8                 80.0
+Project      10          8                 80.0
+Study         8          6                 75.0
+Other         3          2                 66.7
+Health        7          4                 57.1
+
+--- By priority ---
+          total  completed  completion_rate_pct
+priority                                       
+High         10         10                100.0
+Medium       18         14                 77.8
+Low          17         10                 58.8
+
+--- Insights ---
+  * Overall completion rate is 75.6% (34 of 45 tasks).
+  * Best category: Personal (85.7% done); weakest: Health (57.1%).
+  * High-priority tasks are finished more often than low-priority ones - priorities are being respected.
+  * 70.6% of completed tasks were finished on or before the due date; average time from creation to completion is 3.4 days.
+  * Most productive weekday: Wednesday (7 tasks completed).
+  * Time estimates are 71.7% accurate; tasks are generally under-estimated.
+  * Warning: 11 open task(s) are overdue.
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 8
+  saved outputs/charts/completion_trend.png
+  saved outputs/charts/category_breakdown.png
+  saved outputs/charts/priority_distribution.png
+  saved outputs/charts/weekday_pattern.png
+  saved outputs/charts/estimate_vs_actual.png
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 9
+(E)xport or (I)mport [E]: e
+  Exported 45 tasks to data/tasks_export.csv
+
+========== PRODUCTIVITY TRACKER ==========
+ 1. Add task              6. Search / filter
+ 2. View all (by priority) 7. Productivity summary
+ 3. Update task           8. Generate charts
+ 4. Mark task complete    9. Export to CSV / Import from CSV
+ 5. Delete task           0. Exit
+===========================================
+Choose an option: 0
+Goodbye!
