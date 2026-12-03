@@ -18,7 +18,7 @@ All input passes through validators before it touches data. Updates are all-or-n
 never reused, and files are written atomically.
 
 ## 4. Analysis and visualisation (Phase 3)
-Run on 45 sample tasks (1-25 Nov 2026 creation dates):
+Run on 46 tasks (45 sample tasks plus 1 task added during testing):
 
 | Metric | Result |
 |---|---|
@@ -41,7 +41,7 @@ distribution, weekday pattern and estimated-vs-actual time.
 
 **Insights:** (1) High-priority work is finished reliably, so the priority rule matches behaviour.
 (2) Health habits are the weakest category and are easily postponed. (3) Estimates are too
-optimistic - adding about 30-40% buffer would improve planning. (4) Every open task is overdue, so a
+optimistic - adding about 30-40% buffer would improve planning. (4) 11 of the 12 open tasks are overdue, so a
 weekly review of open items is needed.
 
 *Note: the sample data is generated (`seed_data.py`, seed 42) for demonstration; replace it with real
@@ -64,7 +64,7 @@ errors being handled (empty title, bad date, bad minutes, unknown id, invalid me
 
 ## 6. Demonstration (Phase 5)
 `outputs/demo_session_trace.txt` is a complete scripted run: view, add, invalid adds, update,
-complete, search, delete, summary, charts, export. Screenshots are in `screenshots/`.
+complete, search, delete, summary, charts, exportˀScreenshots are in the repository root (1_menu.png to 7_tests.png).
 
 ## 7. Limitations and future work
 Single user, console interface, no recurring tasks or reminders. Possible next steps: a GUI or
