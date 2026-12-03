@@ -64,7 +64,7 @@ errors being handled (empty title, bad date, bad minutes, unknown id, invalid me
 
 ## 6. Demonstration (Phase 5)
 `outputs/demo_session_trace.txt` is a complete scripted run: view, add, invalid adds, update,
-complete, search, delete, summary, charts, export Screenshots are in the repository root (1_menu.png to 7_tests.png).
+complete, search, delete, summary, charts, export. Screenshots are in the repository root (1_menu.png to 7_tests.png).
 
 ## 7. Limitations and future work
 Single user, console interface, no recurring tasks or reminders. Possible next steps: a GUI or
