@@ -22,7 +22,7 @@ Run on 45 sample tasks (1-25 Nov 2026 creation dates):
 
 | Metric | Result |
 |---|---|
-| Completion rate | 75.6% (34 of 45) |
+| Completion rate | 73.9% (34 of 46)|
 | Completed on or before due date | 70.6% |
 | Average days from creation to completion | 3.4 |
 | Hours logged on completed tasks | 43.1 |
@@ -31,7 +31,7 @@ Run on 45 sample tasks (1-25 Nov 2026 creation dates):
 
 | Priority | Completion rate |
 |---|---|
-| High | 100% (10/10) |
+| High | 90.9% (10/11). |
 | Medium | 77.8% (14/18) |
 | Low | 58.8% (10/17) |
 
