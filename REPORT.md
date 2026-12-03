@@ -31,7 +31,7 @@ Run on 46 tasks (45 sample tasks plus 1 task added during testing):
 
 | Priority | Completion rate |
 |---|---|
-| High | 90.9% (10/11). |
+| High | 90.9% (10/11) |
 | Medium | 77.8% (14/18) |
 | Low | 58.8% (10/17) |
 
